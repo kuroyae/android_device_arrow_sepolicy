@@ -1,1 +1,4 @@
 get_prop(appdomain, vendor_persist_camera_prop)
+
+# Allow apps to reopen their own substituted memfd/tmpfs files (custom_rom_hide)
+allow appdomain appdomain_tmpfs:file open;

@@ -10,3 +10,8 @@ persist.vendor.recovery_update         u:object_r:recovery_update_prop:s0
 
 # Wi-Fi Display
 media.wfd.                             u:object_r:media_wfd_prop:s0
+
+# Spoof props (restricted to system internal)
+persist.sys.spoof.                      u:object_r:spoof_prop:s0
+persist.sys.pihooks.                    u:object_r:spoof_prop:s0
+persist.sys.pixelprops.                 u:object_r:spoof_prop:s0

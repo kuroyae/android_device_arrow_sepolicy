@@ -11,3 +11,6 @@ type dc_dimming_service, system_api_service, system_server_service, service_mana
 
 # LMO Freeform
 type lmo_freeform_service, system_api_service, system_server_service, service_manager_type;
+
+# DuckRkp
+type duck_rkp_service, service_manager_type;
