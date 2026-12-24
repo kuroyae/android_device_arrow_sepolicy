@@ -6,3 +6,6 @@ system_public_prop(media_wfd_prop);
 
 # Spoof props (restricted to system internal)
 system_internal_prop(spoof_prop)
+
+system_internal_prop(rom_version_prop)
+neverallow untrusted_app_all rom_version_prop:file { open read map };

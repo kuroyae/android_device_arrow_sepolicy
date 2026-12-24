@@ -15,3 +15,6 @@ media.wfd.                             u:object_r:media_wfd_prop:s0
 persist.sys.spoof.                      u:object_r:spoof_prop:s0
 persist.sys.pihooks.                    u:object_r:spoof_prop:s0
 persist.sys.pixelprops.                 u:object_r:spoof_prop:s0
+
+ro.modversion   u:object_r:rom_version_prop:s0 exact string
+ro.arrow.       u:object_r:rom_version_prop:s0 prefix string

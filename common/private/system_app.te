@@ -10,3 +10,5 @@ set_prop(system_app, recovery_update_prop)
 # DC Dimming
 allow system_server vendor_sysfs_dc_dim:file rw_file_perms;
 add_service(system_server, dc_dimming_service);
+
+get_prop(system_app, rom_version_prop)
